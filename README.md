@@ -1,27 +1,27 @@
  
-<!-- ======================================================= -->
-<!--                    HEADER / BANNER                      -->
-<!-- ======================================================= -->
+<!-- ========================================================= -->
+<!--                    PROFILE HEADER                         -->
+<!-- ========================================================= -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Muhammad%20Azfar%20Syukri&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Technology%20Innovator&descAlignY=58&descSize=17" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:161B33,50:242B4A,100:414A77&height=230&section=header&text=Muhammad%20Azfar%20Syukri&fontSize=40&fontColor=FFFFFF&fontAlignY=36&desc=Software%20Engineer%20%7C%20AI%20Enthusiast%20%7C%20Technology%20Innovator&descAlignY=58&descSize=15" />
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Informatics+Student+%40+Universitas+Syiah+Kuala;Passionate+about+Software+Engineering;Exploring+Artificial+Intelligence+%26+Machine+Learning;Building+Innovative+IoT+Solutions;Turning+Ideas+Into+Real-World+Impact" alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Azfar+%F0%9F%91%8B;Informatics+Student+at+Universitas+Syiah+Kuala;Passionate+about+Software+Engineering;Exploring+AI%2C+Machine+Learning+%26+IoT;Building+Technology+That+Makes+an+Impact" />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+<a href="https://github.com/farrr18">
+<img src="https://komarev.com/ghpvc/?username=farrr18&label=PROFILE+VIEWS&color=70A5FD&style=for-the-badge" />
+</a>
+
+<a href="https://github.com/farrr18?tab=followers">
+<img src="https://img.shields.io/github/followers/farrr18?label=Followers&style=for-the-badge&color=70A5FD&logo=github" />
+</a>
 
 </div>
 
 ---
-
-<!-- ======================================================= -->
-<!--                       ABOUT ME                          -->
-<!-- ======================================================= -->
 
 ## 👨‍💻 About Me
 
@@ -29,7 +29,7 @@
 class Azfar:
     def __init__(self):
         self.name = "Muhammad Azfar Syukri"
-        self.nickname = "Azfar"
+        self.username = "farrr18"
         self.education = "Informatics @ Universitas Syiah Kuala"
         self.role = "Aspiring Software Engineer"
 
@@ -43,29 +43,31 @@ class Azfar:
         ]
 
         self.languages = ["Python", "C"]
-        self.currently_learning = [
-            "Data Structures & Algorithms",
-            "Web Development",
-            "Artificial Intelligence"
+
+        self.currently_exploring = [
+            "Software Development",
+            "AI & Machine Learning",
+            "IoT Solutions",
+            "Problem Solving"
         ]
 
     def motto(self):
-        return "Learn, Build, Innovate, and Make an Impact."
+        return "Learn. Build. Innovate. Make an Impact."
 
 me = Azfar()
 ```
 
-Hi! I'm **Azfar**, an Informatics student at Universitas Syiah Kuala who is passionate about technology, programming, and innovation.
+Hi! I'm **Azfar**, an Informatics student at **Universitas Syiah Kuala**, Indonesia, with a strong interest in software engineering, artificial intelligence, and technological innovation.
 
-I enjoy exploring how technology can solve real-world problems, developing software solutions, and experimenting with emerging technologies such as AI, Machine Learning, and IoT.
+I enjoy exploring new technologies, developing creative solutions, and turning ideas into meaningful real-world applications.
 
-Beyond programming, I have experience participating in research and innovation competitions, developing technology-based projects, and collaborating with teams to transform ideas into practical solutions.
+My journey also involves research and innovation competitions, where I've had opportunities to collaborate with teams, develop technology-based projects, and bring innovative ideas to life.
 
-- 🔭 Currently exploring Software Engineering and AI.
-- 🌱 Learning new technologies and improving my programming skills.
-- 🧠 Interested in AI, IoT, Cybersecurity, and Research & Development.
-- 🏆 Experienced in technology innovation and research competitions.
-- 🚀 My goal is to build impactful technology solutions.
+- 🔭 Currently exploring Software Engineering and Artificial Intelligence.
+- 🌱 Continuously learning programming and emerging technologies.
+- 🧠 Interested in AI, Machine Learning, IoT, and Cybersecurity.
+- 🏆 Experienced in national and international innovation competitions.
+- 🚀 Aspiring to build impactful technology solutions and innovative products.
 
 ---
 
@@ -74,77 +76,65 @@ Beyond programming, I have experience participating in research and innovation c
 ### Programming Languages
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=python,c,cpp,js,html,css" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,html,css,js&theme=dark" />
 </p>
 
-### Frameworks, Platforms & Technologies
+### Development Tools & Platforms
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,arduino,raspberrypi,flask,react" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,arduino,react&theme=dark" />
 </p>
 
-### Areas of Interest
+### Technologies & Interests
 
 <p align="left">
-<img src="https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge&logo=scikitlearn&logoColor=orange" />
-<img src="https://img.shields.io/badge/Internet_of_Things-0078D4?style=for-the-badge&logo=internetofthings&logoColor=white" />
-<img src="https://img.shields.io/badge/Cybersecurity-111111?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" />
-<img src="https://img.shields.io/badge/Software_Engineering-00599C?style=for-the-badge&logo=codeforces&logoColor=white" />
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge&logo=scikitlearn&logoColor=orange" />
+  <img src="https://img.shields.io/badge/Internet%20of%20Things-0078D4?style=for-the-badge&logo=internetofthings&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cybersecurity-181717?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" />
+  <img src="https://img.shields.io/badge/Software%20Engineering-3178C6?style=for-the-badge&logo=codeforces&logoColor=white" />
 </p>
 
 ---
 
 ## 🚀 Featured Projects
 
-Here are some of the projects I've worked on:
-
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🫁 AeroCare AI
 
 **AI-Powered Breath Analysis**
 
-An IoT-based electronic nose system designed to analyze breath compounds and provide preliminary health screening insights using machine learning.
+An IoT-based electronic nose designed for preliminary breath screening and health insights using sensor technology and machine learning.
 
-**Technologies:** ESP32, Python, Machine Learning, IoT.
+**Tech:** ESP32, Python, IoT, Machine Learning.
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🌱 HYDROMIND
 
-**Smart Agriculture System**
+**Smart Agriculture & Irrigation**
 
-An IoT-based smart irrigation and scheduled fertilization system with real-time monitoring through the Blynk platform.
+An IoT-powered automatic irrigation and scheduled fertilization system with real-time monitoring through the Blynk platform.
 
-**Technologies:** ESP32, IoT, Blynk, Sensors.
+**Tech:** ESP32, IoT, Blynk, Sensors.
 
 </td>
 </tr>
+
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🗺️ StuntWatch
 
 **AI-Powered Stunting Risk Mapping**
 
-An interactive platform for exploring stunting risk across Indonesian provinces and districts, with explainable AI insights and data-driven policy recommendations.
+An interactive platform for exploring stunting risk across Indonesia's provinces and districts, featuring explainable AI insights and data-driven policy recommendations.
 
-**Technologies:** AI, Data Visualization, Web Development.
-
-</td>
-<td width="50%">
-
-### 🩻 PulmoTriage
-
-**Offline AI-Assisted TB Triage**
-
-An offline-oriented tuberculosis triage solution featuring X-ray heatmaps, clinical decision support, and referral document generation.
-
-**Technologies:** AI, Medical Imaging, Machine Learning.
+**Tech:** AI, SHAP, Data Visualization, Web Development.
 
 </td>
 </tr>
@@ -154,15 +144,22 @@ An offline-oriented tuberculosis triage solution featuring X-ray heatmaps, clini
 
 ## 🏆 Achievements & Recognition
 
-- 🥇 Gold Medal — World Young Inventors Exhibition (WYIE).
-- 🏅 Thailand Special Award — WYIE.
-- 🥇 Gold Medal — International Invention and Science Project Olympiad (I²ASPO).
-- 🏅 REsolution Special Award — I²ASPO.
-- 🥈 Silver Medal — International Invention and Science Project Olympiad.
-- 🥇 1st Place — National Technology Innovation Competition.
-- 🥉 Informatics & Mathematics Olympiad achievements.
+Some highlights from my research, innovation, and competition journey:
 
-*Passionate about continuous learning, research, and technological innovation.*
+| Achievement | Recognition |
+|:---|:---|
+| World Young Inventors Exhibition (WYIE) 2024 | 🥇 Gold Medal |
+| WYIE 2024 | 🏅 Thailand Special Award |
+| World Young Inventors Exhibition (WYIE) 2025 | 🥇 Gold Medal |
+| International Invention and Science Project Olympiad (I²ASPO) 2025 | 🥇 Gold Medal |
+| I²ASPO 2025 | 🏅 REsolution Special Award |
+| I²ASPO 2024 | 🥈 Silver Medal |
+| INFEST XII 2026 | 🏆 3rd Place & Best Social Impact |
+| Informatics Olympiad – POSI 2025 | 🥇 Gold Medal |
+| Science Olympiad – POSI 2024 | 🥈 Silver Medal |
+| Merdeka Science Competition 2025 | 🥉 Bronze Medal |
+
+*Driven by curiosity, continuous learning, and a passion for technological innovation.*
 
 ---
 
@@ -170,13 +167,17 @@ An offline-oriented tuberculosis triage solution featuring X-ray heatmaps, clini
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=farrr18&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+<a href="https://github.com/farrr18">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=farrr18&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" />
+</a>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=farrr18&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<a href="https://github.com/farrr18">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=farrr18&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+</a>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=farrr18&theme=tokyonight&hide_border=true" />
+<img width="70%" src="https://streak-stats.demolab.com?user=farrr18&theme=tokyonight&hide_border=true&background=1A1B27&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD" />
 
 </div>
 
@@ -186,41 +187,44 @@ An offline-oriented tuberculosis triage solution featuring X-ray heatmaps, clini
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=farrr18&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=farrr18&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=ffffff&area=true&hide_border=true&custom_title=Azfar's%20Contribution%20Graph" />
 
 </div>
 
 ---
 
-## 🐍 Contribution Snake
+## 🐍 Watch My Contributions Get Eaten!
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/farrr18/farrr18/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
+<img src="https://raw.githubusercontent.com/farrr18/farrr18/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" width="100%" />
 
 </div>
 
 ---
 
-## 🌐 Connect With Me
+## 🌐 Let's Connect!
+
+I'm always open to connecting with fellow developers, researchers, innovators, and technology enthusiasts.
 
 <div align="center">
-
-<a href="https://www.linkedin.com/in/muhammad-azfar-syukri/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="https://www.instagram.com/azfarsyukri._/">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
-
-<a href="mailto:muhammad.azfar.syukri@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
 
 <a href="https://github.com/farrr18">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
+<a href="https://www.linkedin.com/in/muhammad-azfar-syukri-aa613b338/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://www.instagram.com/azfarsyukri._/">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+<a href="mailto:muhammad.azfar.syukri@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**📧 Email:** [muhammad.azfar.syukri@gmail.com](mailto:muhammad.azfar.syukri@gmail.com)
 
 </div>
 
@@ -228,10 +232,12 @@ An offline-oriented tuberculosis triage solution featuring X-ray heatmaps, clini
 
 <div align="center">
 
-### 💡 "Innovation begins with curiosity and grows through experimentation."
+### 💡 "Great things are built by those who never stop learning."
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" width="100%" />
+*Learn with curiosity. Build with purpose. Innovate with impact.*
 
-**Thanks for visiting my profile! Let's build something meaningful together. 🚀**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:161B33,50:242B4A,100:414A77&height=120&section=footer" />
+
+**Thanks for visiting my profile! Let's create something meaningful together. 🚀**
 
 </div>
