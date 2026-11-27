@@ -181,17 +181,27 @@ Some highlights from my research, innovation, and competition journey:
 
 </div>
 
----
+<!-- ================= CONTRIBUTION ACTIVITY ================= -->
 
-## 📈 Contribution Activity
+## 🌌 Contribution Activity
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=farrr18&theme=tokyonight" width="100%" />
+<picture>
+  <source
+    media="(prefers-reduced-motion: reduce)"
+    srcset="https://raw.githubusercontent.com/farrr18/farrr18/comet-graph/comet-reduced.svg"
+  />
+  <img
+    src="https://raw.githubusercontent.com/farrr18/farrr18/comet-graph/comet.svg"
+    width="100%"
+    alt="Azfar's Comet Contribution Graph"
+  />
+</picture>
 
 </div>
 
----
+<!-- ========================================================= -->
 
 ## 🐍 Watch My Contributions Get Eaten!
 
