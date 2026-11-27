@@ -187,7 +187,7 @@ Some highlights from my research, innovation, and competition journey:
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=farrr18&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Contribution Graph" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=farrr18&theme=tokyonight" width="100%" />
 
 </div>
 
