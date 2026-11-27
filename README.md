@@ -165,6 +165,7 @@ Some highlights from my research, innovation, and competition journey:
 | International Invention and Science Project Olympiad (I²ASPO) 2025 | 🥇 Gold Medal |
 | I²ASPO 2025 | 🏅 REsolution Special Award |
 | I²ASPO 2024 | 🥈 Silver Medal |
+| ASEAN Innovative Science Environmental and Entrepreneur Fair 2025 | 🥈 Silver Medal |
 | INFEST XII 2026 | 🏆 Best Social Impact |
 | Scientific Research Competation – PILMIPA 2026 | 🥈 2nd Place |
 
