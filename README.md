@@ -137,6 +137,17 @@ An interactive platform for exploring stunting risk across Indonesia's provinces
 **Tech:** AI, SHAP, Data Visualization, Web Development.
 
 </td>
+<td width="50%" valign="top">
+
+### ❤️ Smart Heart Pulse Sensor (SHPS)
+
+**IoT-Based Heart Rate Monitoring**
+
+An affordable heart monitoring prototype using an ESP32 and AD8232 ECG sensor to detect heart signals and calculate heart rate. Integrated with GSM technology to send monitoring results through SMS notifications.
+
+**Tech:** ESP32, AD8232 ECG, GSM, IoT, LCD/OLED.
+
+</td>
 </tr>
 </table>
 
@@ -154,10 +165,8 @@ Some highlights from my research, innovation, and competition journey:
 | International Invention and Science Project Olympiad (I²ASPO) 2025 | 🥇 Gold Medal |
 | I²ASPO 2025 | 🏅 REsolution Special Award |
 | I²ASPO 2024 | 🥈 Silver Medal |
-| INFEST XII 2026 | 🏆 3rd Place & Best Social Impact |
-| Informatics Olympiad – POSI 2025 | 🥇 Gold Medal |
-| Science Olympiad – POSI 2024 | 🥈 Silver Medal |
-| Merdeka Science Competition 2025 | 🥉 Bronze Medal |
+| INFEST XII 2026 | 🏆 Best Social Impact |
+| Scientific Research Competation – PILMIPA 2026 | 🥈 2nd Place |
 
 *Driven by curiosity, continuous learning, and a passion for technological innovation.*
 
