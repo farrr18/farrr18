@@ -178,7 +178,8 @@ Some highlights from my research, innovation, and competition journey:
 <div align="center">
 
 <a href="https://github.com/farrr18">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=farrr18&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" />
+  <img height="180"
+    src="https://github-stats-extended.vercel.app/api?username=farrr18&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=default" />
 </a>
 
 <a href="https://github.com/farrr18">
